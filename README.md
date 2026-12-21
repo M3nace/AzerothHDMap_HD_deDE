@@ -1,3 +1,5 @@
+<img src="icon.png" width="160" align="right" alt="Azeroth HD Map – HD Deutsch">
+
 # Azeroth HD Map – HD style (Deutsch)
 
 German HD world maps for **[Azeroth HD Map](https://www.curseforge.com/wow/addons/azeroth-hd-map-core)** on World of Warcraft: Forever.
@@ -14,9 +16,11 @@ The game's own German map art (zone names such as *Wald von Elwynn*, *Dämmerwal
    - with Azeroth HD Map 0.8.0 or newer: `/ahd` → *Map language* → *Auto* (follows your client) or *Deutsch*, or `/ahd lang deDE`. With the fog of war on and the *Hidden* fog style (`/ahd fog hidden`), unexplored areas use this pack's HD unexplored art;
    - with Azeroth HD Map 0.7.1 or older: the map's *Style* button has **HD DE**, or type `/ahd style HD_DE`. On a German client it is selected for you the first time.
 
+The CurseForge page text is in [English](curseforge/description_en.md) and [German](curseforge/description_de.md).
+
 ## Releases
 
-Push a tag (`0.4.0`, `0.4.0-beta1`, `0.4.0-alpha1`) and the *Release* GitHub Action builds `AzerothHDMap_HD_deDE-<tag>.zip`, then publishes it to GitHub Releases and CurseForge (release, beta or alpha), with [CHANGELOG.md](CHANGELOG.md) as the changelog. Add the new version to CHANGELOG.md before tagging. The action needs a `CF_API_KEY` secret (a CurseForge API token) and a `CF_PROJECT_ID` variable in the repository settings. `.pkgmeta` leaves out `tools`, `screenshots` and this README, and the `.toc` version comes from the tag.
+Push a tag (`0.4.0`, `0.4.0-beta1`, `0.4.0-alpha1`) and the *Release* GitHub Action builds `AzerothHDMap_HD_deDE-<tag>.zip`, then publishes it to GitHub Releases and CurseForge (release, beta or alpha), with [CHANGELOG.md](CHANGELOG.md) as the changelog. Add the new version to CHANGELOG.md before tagging. The action needs a `CF_API_KEY` secret (a CurseForge API token) and a `CF_PROJECT_ID` variable in the repository settings. `.pkgmeta` leaves out `tools`, `screenshots`, `curseforge`, `icon.png` and this README, and the `.toc` version comes from the tag.
 
 ## Rebuild it yourself
 

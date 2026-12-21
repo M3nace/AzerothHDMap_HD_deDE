@@ -7,4 +7,6 @@ manual-changelog:
 ignore:
     - tools
     - screenshots
+    - curseforge
+    - icon.png
     - README.md
