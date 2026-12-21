@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: Azeroth HD Map - HD style (Deutsch)
+## Title-deDE: Azeroth HD Map - HD-Stil (Deutsch)
+## Notes: German HD maps for Azeroth HD Map: the game's German map art, upscaled 4x with Real-ESRGAN. Requires Azeroth HD Map.
+## Notes-deDE: Deutsche HD-Karten für Azeroth HD Map: die deutschen Karten des Spiels, 4x vergrößert mit Real-ESRGAN. Benötigt Azeroth HD Map.
+## IconTexture: Interface\AddOns\AzerothHDMap\Media\icon
+## Author: M3nace
+## Version: @project-version@
+## Dependencies: AzerothHDMap
+## SavedVariables: AzerothHDMapDEDB
+
+Manifest.lua
+Language.lua

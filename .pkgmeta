@@ -1,0 +1,10 @@
+package-as: AzerothHDMap_HD_deDE
+
+manual-changelog:
+    filename: CHANGELOG.md
+    markup-type: markdown
+
+ignore:
+    - tools
+    - screenshots
+    - README.md
